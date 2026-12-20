@@ -3,3 +3,11 @@
 # Tool outputs
 audit-report.json
 audit_v*.txt
+
+__pycache__/
+/Fig1.png
+/Fig2.png
+/Revision_*.csv
+/Revision_*.pdf
+/Revision_*.png
+/Revision_NUMERICAL_CHECKS.json

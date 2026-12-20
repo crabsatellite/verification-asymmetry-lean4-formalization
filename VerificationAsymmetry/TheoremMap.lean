@@ -1,9 +1,8 @@
 /-
   VerificationAsymmetry/TheoremMap.lean
 
-  Current-journal-paper theorem map, following the publication-facing pattern
-  used by the Gray Code project.  Every numbered mathematical object and every
-  load-bearing displayed derivation in the current EINT manuscript has a named
+  Historical baseline theorem map.  Every numbered mathematical object and every
+  load-bearing displayed derivation in the baseline manuscript has a named
   Lean carrier or theorem below.
 
   Scope rule:

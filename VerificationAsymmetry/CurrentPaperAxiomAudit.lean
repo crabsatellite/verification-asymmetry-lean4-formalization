@@ -1,4 +1,4 @@
-/- Current EINT submission manuscript axiom audit. -/
+/- Historical baseline manuscript axiom audit. -/
 
 import VerificationAsymmetry.TheoremMap
 

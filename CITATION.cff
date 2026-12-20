@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this formalization, please cite the software repository and the companion paper."
 type: software
 title: "Verification Asymmetry: Lean 4 Formalization"
-version: 0.4.13
-date-released: 2026-08-26
+version: 0.5.0
+date-released: 2026-12-20
 doi: "10.5281/zenodo.22058379"
 authors:
   - family-names: Li
@@ -20,8 +20,4 @@ keywords:
   - apprenticeship
   - economics of innovation
 abstract: >-
-  Machine-checked formal companion for Verification Asymmetry under AI
-  Substitution. The current-paper theorem map covers the numbered mathematical
-  objects and displayed derivations of the EINT manuscript, with one typed
-  declaration per formal claim, exact per-claim axiom boundaries, explicit
-  scope-only prose, and exact-object consumption bridges.
+  Lean 4 proofs and numerical examples for Verification Asymmetry under AI Substitution. The revision derives the CES relative price and Cobb-Douglas income share, tracks review capacity through cohort turnover, and compares training choices under flexible and fixed starting pay. THEOREMS.tsv maps 110 declarations, including definitions and intermediate results, to the paper. The numerical script reproduces both figures from illustrative parameters.

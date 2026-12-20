@@ -31,6 +31,10 @@ jobs:
         working-directory: .
         run: lake build
         timeout-minutes: 60
-      - name: Verify current-paper closure and trust boundary
+      - name: Check historical baseline
         working-directory: .
         run: python verify_release.py --skip-build
+
+      - name: Check the 110 revised declarations
+        run: python verify_revision.py
+        timeout-minutes: 60
